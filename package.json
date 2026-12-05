@@ -1,0 +1,56 @@
+{
+  "name": "insomnia-plugin-nodecode",
+  "version": "0.1.0",
+  "description": "Insomnia plugin for the Nodecode API (Cyber v1, Decide v1, Image v1, and MCP): auto-auth hook, model and endpoint template tags, live pricing lookup, and starter API collection.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "Foresight Labs <hi@nodecode.ai> (https://nodecode.ai/)",
+  "homepage": "https://nodecode.ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodecode-ai/insomnia-plugin-nodecode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nodecode-ai/insomnia-plugin-nodecode/issues"
+  },
+  "keywords": [
+    "insomnia-plugin",
+    "insomnia",
+    "nodecode",
+    "cyber-v1",
+    "llm",
+    "ai",
+    "openai",
+    "anthropic",
+    "mcp",
+    "api"
+  ],
+  "insomnia": {
+    "name": "nodecode",
+    "displayName": "Nodecode",
+    "description": "Auto-auth hook, model and endpoint template tags, live pricing lookup, and starter collection for the Nodecode API (Cyber v1, Decide v1, Image v1, and MCP).",
+    "unlisted": false,
+    "publisher": {
+      "name": "Foresight Labs",
+      "icon": "https://nodecode.ai/favicon.ico"
+    },
+    "images": {
+      "icon": "icon.png"
+    }
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "collection/",
+    "icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
